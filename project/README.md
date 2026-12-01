@@ -8,6 +8,14 @@ It takes about 2.5 hours. You need: your own computer, with uv, or Colab, which 
 
 Work in `starter/`, one notebook a part, from the top. A cell under **Your turn** is yours to finish, and the cell after it checks your work. `solution/` is the finished project: read it when you are stuck, or afterwards, to compare.
 
+On your own computer, these lines open the starter in Jupyter; Colab, from each part's link below, is the other way in.
+
+```bash
+git clone https://github.com/FaydenAI/learn-linear-algebra.git
+cd learn-linear-algebra/project/starter
+uvx --from jupyterlab --with numpy --with matplotlib --with scikit-learn jupyter-lab
+```
+
 | Part | What you build | Open |
 |---|---|---|
 | 1. The photo as numbers | A colour photo is a grid of pixels, and each pixel is three lights: red, green and blue. Here you turn it into one matrix of greys, the matrix the rest of the project works on. | [notebook](starter/01-the-photo-as-numbers.ipynb) · [in Colab](https://colab.research.google.com/github/FaydenAI/learn-linear-algebra/blob/main/project/starter/01-the-photo-as-numbers.ipynb) |
